@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weathereport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+    <h1>Weathereport 🌤️</h1>
+
+    <div class="search">
+        <input type="text" id="cityInput" placeholder="Enter city">
+        <button id="searchBtn">Search</button>
+        <button id="locBtn">📍 Location</button>
+    </div>
+
+    <div class="weather">
+        <h2 id="cityName"></h2>
+        <h1 id="temp"></h1>
+        <p id="condition"></p>
+    </div>
+
+    <div class="details">
+        <p>Humidity: <span id="humidity"></span></p>
+        <p>Wind: <span id="wind"></span></p>
+    </div>
+
+    <div id="forecast" class="forecast"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
